@@ -6,6 +6,11 @@
 
 export const mannheimArticles = [
   {
+    title: "SEBI's Switch Relief Turns on a Detail Nobody Has Settled",
+    date: 'Dec 2026',
+    url: 'https://mannheimcapital.com/writing/sebis-switch-relief-turns-on-a-detail-nobody-has-settled',
+  },
+  {
     title: 'The DPDP Act Has No Small-Distributor Exemption',
     date: 'Sep 2026',
     url: 'https://mannheimcapital.com/writing/the-dpdp-act-has-no-small-distributor-exemption',
@@ -49,10 +54,5 @@ export const mannheimArticles = [
     title: 'CAS Fixed One Closing-Price Problem and Created Another',
     date: 'Sep 2026',
     url: 'https://mannheimcapital.com/writing/cas-fixed-one-closing-price-problem-and-created-another',
-  },
-  {
-    title: "A Life Cycle Fund's Discipline Expires in Year Four",
-    date: 'Sep 2026',
-    url: 'https://mannheimcapital.com/writing/lifecycle-funds-discipline-expires-in-year-four',
   },
 ]
