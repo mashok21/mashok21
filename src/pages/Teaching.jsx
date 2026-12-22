@@ -7,7 +7,6 @@ import PositionRow from '../components/PositionRow'
 import Recommendations from '../components/Recommendations'
 import { pedagogyNote, teachingRoles, talks } from '../data/teaching'
 import { teachingRecommendations } from '../data/recommendations'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
 
 function TeachingPositionRow(role) {
   return (
@@ -58,11 +57,7 @@ function TalkList({ items }) {
         {(talk) => (
           <>
             <span className="entry__title">
-              {talk.url ? (
-                <ExternalLink href={talk.url}>{talk.title}</ExternalLink>
-              ) : (
-                talk.title
-              )}
+              {talk.url ? <ExternalLink href={talk.url}>{talk.title}</ExternalLink> : talk.title}
             </span>
             <span className="entry__meta">{talk.date}</span>
             <div className="entry__note">
@@ -76,8 +71,6 @@ function TalkList({ items }) {
 }
 
 export default function Teaching() {
-  usePageMetaForRoute('/teaching')
-
   const current = teachingRoles.filter((r) => r.status === 'current')
   const past = teachingRoles.filter((r) => r.status === 'past')
   const pastTree = { theme: 'Past', subgroups: groupPastRolesByYear(past) }
@@ -85,11 +78,18 @@ export default function Teaching() {
   return (
     <div className="page">
       <div className="container">
-        <SectionHeader eyebrow="Academia" title="Current and past teaching roles" intro={pedagogyNote} />
+        <SectionHeader
+          eyebrow="Academia"
+          title="Current and past teaching roles"
+          intro={pedagogyNote}
+        />
+        <div className="actions">
+          <a href="/cv/Ashok-M-Academic.pdf">Academic CV (PDF)</a>
+          <a href="/lab#timing">Classroom exercise</a>
+          <a href="/contact">Invite me to teach</a>
+        </div>
         <RoleList roles={current} label="Current" />
-        {past.length > 0 ? (
-          <EntryGroupTree group={pastTree} renderEntry={TeachingPositionRow} />
-        ) : null}
+        {past.length > 0 ? <EntryGroupTree group={pastTree} renderEntry={TeachingPositionRow} /> : null}
         <TalkList items={talks} />
         <Section title="What learners say">
           <Recommendations items={teachingRecommendations} />

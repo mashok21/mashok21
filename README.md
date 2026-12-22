@@ -22,11 +22,11 @@ Website: **[mashok21.com](https://mashok21.com)**
 
 This repo is the source of the personal website above.
 
-- **Front end:** Vite + React 18 with React Router. Pages cover research, teaching, experience,
+- **Front end:** Vite + React 18 with static HTML for each route. Pages cover research, teaching, experience,
   qualifications, Mannheim Capital, IBBI valuation and more (`src/pages/`).
 - **Server:** a small Express service in `server/` (see `server/.env.example` for its settings).
 - **Deployment:** configured for Vercel (`vercel.json`). `npm run build` builds the site and
-  pre-renders page metadata.
+  generates the HTML, CVs, research citations, per-page share images, RSS and sitemap.
 - **Automation:** GitHub Actions run a build check (`ci.yml`) and a daily sync of writing from
   Mannheim Capital (`sync-mannheim-writing.yml`).
 - **Content:** page content lives in `src/data/`, sourced from `master_profile.md`.
@@ -37,3 +37,5 @@ This repo is the source of the personal website above.
 npm ci
 npm run dev
 ```
+
+For generated downloads and full static pages, run `npm run build` then `npm run preview -- --port 4193`. Run `npm run check` in another terminal with Edge installed.

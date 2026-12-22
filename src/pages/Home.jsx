@@ -1,74 +1,106 @@
-import { Link } from 'react-router-dom'
-import { interests } from '../data/home'
-import { publications, presentations } from '../data/research'
-import ExternalLink from '../components/ExternalLink'
-import EntryList from '../components/EntryList'
-import Section from '../components/Section'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
-
-// Counts come from research.js so the strip cannot drift from the Research
-// page; the rest restate facts already on /qualifications and /experience.
-const highlights = [
-  `${publications.length} journal publications on Austrian economics (2025)`,
-  `${presentations.length} international conference presentations (2025)`,
-  'CFA Charterholder (2011) and Fellow Chartered Accountant, All-India Rank 45 in the ICAI Professional Education Examination-II (May 2003)',
-  'Mannheim Capital serves 100 high-net-worth families as their independent mutual fund distributor',
-  'Twenty years in equity research, wealth management, investment banking and corporate finance',
-]
-
-export default function Home() {
-  usePageMetaForRoute('/')
-
+import { essays } from '../data/profile'
+export function Waves() {
   return (
-    <div className="page">
-      <div className="container">
-        <img
-          src="/images/ashok-headshot.jpg"
-          alt="Ashok M"
-          style={{
-            width: '84px',
-            height: '84px',
-            borderRadius: '50%',
-            objectFit: 'cover',
-            border: '2px solid var(--gold)',
-            marginBottom: '1rem',
-          }}
+    <svg aria-hidden="true" className="waves" viewBox="0 0 600 300" fill="none">
+      {Array.from({ length: 29 }, (_, i) => (
+        <path
+          key={i}
+          d={`M-15 ${156 + i * 3} C 115 ${148 + i * 6}, 138 ${15 + i * 8},300 ${128 + i * 4} S 495 ${i * 8}, 620 ${33 + i * 6}`}
+          stroke={i === 11 ? '#bc6a36' : 'currentColor'}
+          strokeWidth={i === 11 ? 2 : 1}
+          opacity={i === 11 ? 1 : 0.38}
         />
-        <p className="eyebrow">Bengaluru, India</p>
-        <h1>Ashok M</h1>
-        <p style={{ fontSize: '1.1rem', maxWidth: '38rem' }}>
-          Ashok M works at the intersection of economic theory and capital markets. His work spans
-          independent macro research, a boutique mutual fund distribution practice (Mannheim
-          Capital), registered valuation work, and teaching at Bengaluru business schools as a Professor-of-Practice–style
-          educator.
-        </p>
-        <div className="action-row">
-          <ExternalLink className="btn" href="https://www.linkedin.com/in/ashokm-ca-cfa">
-            LinkedIn
-          </ExternalLink>
-          <a className="btn btn--gold" href="/cv/Ashok-M-CV.pdf" download>
-            Download CV
-          </a>
+      ))}
+    </svg>
+  )
+}
+export default function Home() {
+  return (
+    <>
+      <div className="frame hero">
+        <div>
+          <span className="kicker">Research economist &nbsp; / &nbsp; Bengaluru, India</span>
+          <h1>
+            Ashok M<span>.</span>
+          </h1>
+          <p className="stand">
+            I study how credit shapes investment and how technology changes the way we use capital.
+          </p>
+          <p className="sub">
+            I consult for Stonelink Investment Labs and teach economics and statistics. My doctoral
+            research at Srinivas University examines AI investment by NASDAQ-100 firms.
+          </p>
+          <div className="actions">
+            <a className="solid" href="/research">
+              Explore research <span>→</span>
+            </a>
+            <a href="/cv/Ashok-M-CV.pdf" download>
+              Download CV ↓
+            </a>
+          </div>
         </div>
-
-        <p className="text-muted page-intro" style={{ marginTop: '1.5rem' }}>
-          Currently building <Link to="/austrianprocess">Austrian Process</Link>, an interactive
-          platform that turns Austrian capital theory into hands-on tools: a live model of capital
-          structure, real interest-rate data, and a research assistant grounded in primary texts.
-        </p>
-
-        <Section title="Selected achievements" style={{ marginTop: '3rem' }}>
-          <EntryList items={highlights} itemKey={(item) => item}>
-            {(item) => item}
-          </EntryList>
-        </Section>
-
-        <Section title="Interests" style={{ marginTop: '3rem' }}>
-          <EntryList items={interests} itemKey={(item) => item}>
-            {(item) => item}
-          </EntryList>
-        </Section>
+        <div className="portrait">
+          <Waves />
+          <img
+            src="/images/ashok.webp"
+            srcSet="/images/ashok-small.webp 480w, /images/ashok.webp 880w"
+            sizes="(max-width:720px) 230px, (max-width:1280px) 29vw, 360px"
+            width="880"
+            height="1100"
+            fetchpriority="high"
+            alt="Ashok M"
+          />
+          <div className="signature">
+            CFA &nbsp; · &nbsp; FCA &nbsp; · &nbsp; PhD scholar in Economics
+          </div>
+        </div>
       </div>
-    </div>
+      <section className="selection">
+        <div className="frame">
+          <div className="rowhead">
+            <h2>Selected work</h2>
+            <a href="/about">Full profile →</a>
+          </div>
+          <div className="trio">
+            {[
+              [
+                'Doctoral research',
+                'The timing of AI investment',
+                'How do credit conditions affect the commitments firms make to computing capacity?',
+                '/doctoral-research',
+              ],
+              [
+                'Interactive lab',
+                'The cost of a delay',
+                'Move a delivery date and see what happens to a factory’s first year of receipts.',
+                '/lab#timing',
+              ],
+              ['Field notes', essays[1].title, essays[1].intro, '/writing/' + essays[1].slug],
+            ].map(([type, title, desc, url], i) => (
+              <a href={url} key={title}>
+                <span className="kicker">
+                  0{i + 1} &nbsp; / &nbsp; {type}
+                </span>
+                <h3>
+                  {title} <span>↗</span>
+                </h3>
+                <p>{desc}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+      <div className="frame invitation">
+        <h2>In the classroom</h2>
+        <p>
+          I teach behavioural economics and statistics at JAIN Online, and managerial economics,
+          statistics and research methods at Srinivas University.
+        </p>
+        <div className="actions">
+          <a href="/teaching">Teaching portfolio →</a>
+          <a href="/contact">Speaking enquiries →</a>
+        </div>
+      </div>
+    </>
   )
 }

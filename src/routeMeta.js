@@ -1,15 +1,10 @@
-// Single source of truth for per-route <title>/description, consumed both
-// at runtime (usePageMeta, in each page) and at build time (scripts/
-// prerender-meta.mjs, which bakes these into a static HTML shell per route
-// so non-JS crawlers/scrapers see correct tags too, not just index.html's
-// generic fallback). Keep this the only place these strings are written.
 import { pedagogyNote } from './data/teaching.js'
 
 export const routeMeta = {
   '/': {
-    title: null,
+    title: 'Research economist',
     description:
-      'Ashok M — Research economist, investment practitioner, and Professor-of-Practice–style educator. CFA, FCA, PhD scholar in Economics.',
+      'Ashok M studies credit, investment and technology. Explore his doctoral research, economic models, teaching and work in capital markets.',
   },
   '/experience': {
     title: 'Experience',
@@ -37,7 +32,7 @@ export const routeMeta = {
   '/mannheim-capital': {
     title: 'Mannheim Capital',
     description:
-      'A boutique mutual fund distribution practice in Bengaluru, built on capital stewardship aligned with time, not prediction or market timing.',
+      'Mannheim Capital is the brand of Ashok M, AMFI Registered Mutual Fund Distributor, ARN 267503.',
   },
   '/consulting': {
     title: 'Consulting',
@@ -60,3 +55,37 @@ export const routeMeta = {
       'Certifications and coursework that feed directly into research, teaching or the tools used to build things.',
   },
 }
+
+import { publications } from './data/research.js'
+import { essays } from './data/profile.js'
+for (const [path, title, description] of [
+  ['/about', 'About', 'Biography, professional experience, qualifications and downloadable CVs.'],
+  [
+    '/contact',
+    'Contact',
+    'Contact Ashok M for research collaborations, consulting and teaching enquiries.',
+  ],
+  [
+    '/practice',
+    'Practice',
+    'Economic consulting, valuation and mutual fund distribution in Bengaluru.',
+  ],
+  [
+    '/lab',
+    'Economics lab',
+    'Experiment with investment timing, compound growth, credit costs and interest rates in interactive economic models.',
+  ],
+  [
+    '/writing',
+    'Writing',
+    'Short essays and teaching notes about capital, technology and economic decisions.',
+  ],
+  [
+    '/doctoral-research',
+    'AI investment and capital structure',
+    'Doctoral research on credit conditions and AI investment in NASDAQ-100 firms at Srinivas University.',
+  ],
+  ...publications.map((p) => [p.path, p.title, p.note]),
+  ...essays.map((p) => ['/writing/' + p.slug, p.title, p.intro]),
+])
+  routeMeta[path] = { title, description }

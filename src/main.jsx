@@ -1,15 +1,15 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
-import { BrowserRouter } from 'react-router-dom'
+import { hydrateRoot, createRoot } from 'react-dom/client'
 import { Analytics } from '@vercel/analytics/react'
 import App from './App'
 import './styles/global.css'
-
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <BrowserRouter>
-      <App />
-      <Analytics />
-    </BrowserRouter>
-  </React.StrictMode>,
+import './styles/editorial.css'
+const root = document.getElementById('root')
+const path = root.dataset.route || location.pathname.replace(/\/$/, '') || '/'
+const app = (
+  <>
+    <App path={path} />
+    <Analytics />
+  </>
 )
+if (root.firstChild) hydrateRoot(root, app)
+else createRoot(root).render(app)
