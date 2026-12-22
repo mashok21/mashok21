@@ -516,3 +516,29 @@ button {
     break-inside: avoid;
   }
 }
+
+.profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 36px;
+}
+.share-links {
+  border-top: 1px solid currentColor;
+  padding-top: 1rem;
+  font-size: 0.95rem;
+}
+.share-links button {
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  border: none;
+}
+.share-links button:hover {
+  text-decoration: underline;
+}
+.share-links span {
+  overflow-wrap: anywhere;
+}

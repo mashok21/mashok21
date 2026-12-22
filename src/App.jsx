@@ -1,5 +1,6 @@
+import { Profiles } from './components/Connect'
 import { useState } from 'react'
-import { identity as me, links, paths } from './data/profile'
+import { links, paths } from './data/profile'
 import Home from './pages/Home'
 import Research from './pages/Research'
 import Lab from './pages/Lab'
@@ -93,8 +94,7 @@ export default function App({ path }) {
           </div>
           <nav aria-label="Footer">
             <a href="/contact">Contact</a>
-            <a href={me.linkedin}>LinkedIn</a>
-            <a href={me.github}>GitHub</a>
+            <Profiles />
             <a href="/feed.xml">RSS</a>
             <a href="/cv/Ashok-M-CV.pdf">CV (PDF)</a>
           </nav>

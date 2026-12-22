@@ -1,3 +1,4 @@
+import { Profiles, Share } from '../components/Connect'
 import { identity as me, practice, essays } from '../data/profile'
 import { interests } from '../data/home'
 export function Sheet({ title, tag, children, lead }) {
@@ -89,11 +90,13 @@ export function Contact() {
     >
       <div className="actions">
         <a href={'mailto:' + me.email}>{me.email}</a>
-        <a href={me.linkedin}>LinkedIn ↗</a>
+      </div>
+      <h2>Connect</h2>
+      <div className="actions">
+        <Profiles />
       </div>
       <Rows
         items={[
-          [me.github, 'GitHub', 'Code and software projects'],
           ['/cv/Ashok-M-Bio.txt', 'Speaker biography', 'For event programmes and introductions'],
           [
             'https://www.mannheimcapital.com/contact',
@@ -122,6 +125,7 @@ export function Writing({ path }) {
             <a href={entry.related}>{entry.action} →</a>
             <a href="/writing">All writing</a>
           </div>
+          <Share path={path} />
         </article>
       </Sheet>
     )

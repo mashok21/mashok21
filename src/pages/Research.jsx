@@ -1,3 +1,4 @@
+import { Share } from '../components/Connect'
 import { phd, publications as papers, presentations } from '../data/research'
 import { Sheet, Rows } from './Directory'
 const org = 'https://orcid.org/' + phd.orcid
@@ -38,6 +39,7 @@ export default function Research({ path }) {
             </a>
           ))}
         </div>
+        <Share path={path} />
         <h2>Related papers</h2>
         <Papers except={p} />
         <a href="/research">← Research</a>
@@ -83,6 +85,7 @@ export default function Research({ path }) {
           <a href={org}>ORCID ↗</a>
           <a href="/contact">Discuss the research →</a>
         </div>
+        <Share path={path} />
         <h2>Related work</h2>
         <Papers />
       </Sheet>
