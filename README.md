@@ -1,24 +1,27 @@
-# Ashok M
+[![Ashok M — Research economist in Bengaluru, India](.github/profile/ashok.svg)](https://mashok21.com/)
 
-Research economist working at the intersection of economic theory and capital markets.
-Founder of Mannheim Capital, a mutual fund distribution practice.
+**[Website](https://mashok21.com/)** · [Research](https://mashok21.com/research) · [Writing](https://mashok21.com/writing) · [Teaching](https://mashok21.com/teaching) · [LinkedIn](https://www.linkedin.com/in/ashokm-ca-cfa/) · [ORCID](https://orcid.org/0009-0003-1163-1932)
 
-Website: **[mashok21.com](https://mashok21.com)**
+## How does credit shape investment?
 
-## Featured work
+My [doctoral research at Srinivas University](https://mashok21.com/doctoral-research) examines how credit conditions influence investment in AI among NASDAQ-100 firms. I draw on Austrian capital theory to study how firms choose which projects to fund and when.
 
-- **[mutualfundsanalysis](https://github.com/mashok21/mutualfundsanalysis)**: modular Python project
-  analysing mutual fund scheme characteristics: descriptive analysis, structural PCA, clustering,
-  explanatory regression with VIF diagnostics, and a governed next-month forecasting exercise.
-  The underlying dataset is proprietary and not included.
+I teach economics and statistics and consult for [Stonelink Investment Labs](https://mashok21.com/consulting). I also founded [Mannheim Capital](https://mashok21.com/mannheim-capital), a mutual fund distribution practice.
 
-## Other repositories
+## Explore my work
 
-- [challenges](https://github.com/mashok21/challenges): Python practice notebooks (2021-2024)
-- [nodejs_sample](https://github.com/mashok21/nodejs_sample), [js-projects](https://github.com/mashok21/js-projects):
-  Node.js / Express and React learning projects (2023-2024)
+### [Mutual fund analysis](https://github.com/mashok21/mutualfundsanalysis) · Python
 
-## About this repository
+Which funds look alike, and how much can their characteristics tell us about next month? This project uses principal component analysis and clustering to compare schemes. It separates regression analysis of same-month relationships from forecasting. The code is public. The underlying data is proprietary.
+
+### [Economics lab](https://mashok21.com/lab) · Interactive models
+
+A machine generates 10 units of receipts each month it operates. What does a three-month delay cost in the first year? Change the start date in *The cost of a delay* and compare cumulative receipts with the original plan.
+
+[Explore the model equations](src/data/models.js) · [Read about the timing of capital](https://mashok21.com/writing/timing-of-capital)
+
+<details>
+<summary><strong>About this repository and local setup</strong></summary>
 
 This repo is the source of the personal website above.
 
@@ -39,3 +42,5 @@ npm run dev
 ```
 
 For generated downloads and full static pages, run `npm run build` then `npm run preview -- --port 4193`. Run `npm run check` in another terminal with Edge installed.
+
+</details>
