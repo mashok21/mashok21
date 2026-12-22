@@ -1,3 +1,4 @@
+import ExternalLink from '../components/ExternalLink'
 import { useState } from 'react'
 import { models } from '../data/models'
 import { Sheet, Rows } from './Directory'
@@ -95,6 +96,7 @@ function Model({ m }) {
             ))}
           </tbody>
         </table>
+        <p><ExternalLink href="https://github.com/mashok21/economics-lab/blob/main/models.mjs">View the equations on GitHub</ExternalLink></p>
       </details>
     </section>
   )
@@ -113,6 +115,10 @@ export default function Lab() {
           </a>
         ))}
       </div>
+      <p>
+        <ExternalLink href="https://github.com/mashok21/economics-lab">Run the models locally</ExternalLink>
+        {' '}or try three Python experiments on growth, portfolio risk and paired observations.
+      </p>
       <noscript>
         Enable JavaScript to adjust the scenarios. The starting values are shown below.
       </noscript>
