@@ -1,18 +1,17 @@
-// Sourced from master_profile.md Section 3 (Professional / Practitioner Experience).
-// Mannheim Capital and the IBBI valuation practice are independent practice,
-// not employment, but are listed alongside it since both run concurrently
-// with everything else here; each also has its own dedicated page
-// (`/mannheim-capital`, `/ibbi-valuation`). The Stonelink consulting
-// engagement has its own page too (`/consulting`) and stays excluded here.
-// Grouped by function rather than strict chronology: Financial Research
-// (equity/macro research and investment banking/deal analysis) vs Corporate
-// Finance (CFO work and the audit/accounting foundation behind it). Roles
-// are reverse-chronological within each group.
-
 export const experienceGroups = [
   {
-    theme: 'Financial Research',
+    theme: 'Research and financial markets',
     roles: [
+      {
+        title: 'Research Economist (consulting)',
+        employer: 'Stonelink Investment Labs Pvt Ltd',
+        period: 'Jan 2026 – Present',
+        status: 'current',
+        location: 'Bengaluru',
+        path: '/consulting',
+        description:
+          'Independent macroeconomic research on credit conditions, liquidity and interest-rate transmission in India.',
+      },
       {
         title: 'Founder',
         employer: 'Mannheim Capital',
@@ -21,7 +20,7 @@ export const experienceGroups = [
         status: 'current',
         path: '/mannheim-capital',
         description:
-          'Runs an independent boutique mutual fund distribution practice, built on capital stewardship aligned with time rather than prediction or market timing.',
+          'Individual mutual fund distribution practice under the Mannheim Capital brand. Ashok M, AMFI Registered Mutual Fund Distributor, ARN 267503.',
       },
       {
         title: 'Investment Banking Analyst (Private Markets)',
@@ -66,7 +65,8 @@ export const experienceGroups = [
       },
       {
         title: 'India CFO (Consulting Engagement)',
-        employer: 'Medicount (including Medicount Healthcare Pvt Ltd and MediCount Global Ltd), a digital health-financing venture backed by Allianz SE',
+        employer:
+          'Medicount (including Medicount Healthcare Pvt Ltd and MediCount Global Ltd), a digital health-financing venture backed by Allianz SE',
         period: 'Jan 2018 – Mar 2021',
         status: 'past',
         description:

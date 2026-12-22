@@ -1,40 +1,105 @@
-import { Routes, Route } from 'react-router-dom'
-import Nav from './components/Nav'
-import Footer from './components/Footer'
+import { useState } from 'react'
+import { identity as me, links, paths } from './data/profile'
 import Home from './pages/Home'
-import ContinuousLearning from './pages/ContinuousLearning'
 import Research from './pages/Research'
-import AustrianProcess from './pages/AustrianProcess'
+import Lab from './pages/Lab'
+import { Writing, Practice, About, Contact } from './pages/Directory'
 import Teaching from './pages/Teaching'
-import MannheimCapital from './pages/MannheimCapital'
 import Consulting from './pages/Consulting'
-import IbbiValuation from './pages/IbbiValuation'
-import TechStack from './pages/TechStack'
-import Qualifications from './pages/Qualifications'
 import Experience from './pages/Experience'
+import Qualifications from './pages/Qualifications'
+import TechStack from './pages/TechStack'
+import ContinuousLearning from './pages/ContinuousLearning'
+import IbbiValuation from './pages/IbbiValuation'
+import AustrianProcess from './pages/AustrianProcess'
+import MannheimCapital from './pages/MannheimCapital'
 import NotFound from './pages/NotFound'
-
-export default function App() {
+const pages = {
+  '/': Home,
+  '/about': About,
+  '/research': Research,
+  '/doctoral-research': Research,
+  '/lab': Lab,
+  '/writing': Writing,
+  '/practice': Practice,
+  '/contact': Contact,
+  '/teaching': Teaching,
+  '/consulting': Consulting,
+  '/experience': Experience,
+  '/qualifications': Qualifications,
+  '/tech-stack': TechStack,
+  '/continuous-learning': ContinuousLearning,
+  '/ibbi-valuation': IbbiValuation,
+  '/austrianprocess': AustrianProcess,
+  '/mannheim-capital': MannheimCapital,
+}
+export default function App({ path }) {
+  const [open, toggle] = useState(false)
+  const Page =
+    pages[path] ||
+    (path.startsWith('/research/') ? Research : path.startsWith('/writing/') ? Writing : NotFound)
   return (
     <>
-      <Nav />
-      <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/qualifications" element={<Qualifications />} />
-          <Route path="/experience" element={<Experience />} />
-          <Route path="/continuous-learning" element={<ContinuousLearning />} />
-          <Route path="/research" element={<Research />} />
-          <Route path="/austrianprocess" element={<AustrianProcess />} />
-          <Route path="/teaching" element={<Teaching />} />
-          <Route path="/mannheim-capital" element={<MannheimCapital />} />
-          <Route path="/consulting" element={<Consulting />} />
-          <Route path="/ibbi-valuation" element={<IbbiValuation />} />
-          <Route path="/tech-stack" element={<TechStack />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
+      <a href="#content" className="skip">
+        Skip to content
+      </a>
+      <header
+        className="mast"
+        onKeyDown={(e) => {
+          if (e.key === 'Escape') {
+            toggle(false)
+            document.getElementById('menu').focus()
+          }
+        }}
+      >
+        <div className="frame bar">
+          <a href="/" className="wordmark">
+            <span>AM</span> Ashok M
+          </a>
+          <button
+            id="menu"
+            aria-controls="navigation"
+            aria-expanded={open}
+            onClick={() => toggle(!open)}
+          >
+            {open ? 'Close ×' : 'Menu ☰'}
+          </button>
+          <nav id="navigation" data-open={open}>
+            {[...links, ['Contact', '/contact']].map(([label, href]) => (
+              <a
+                key={href}
+                href={href}
+                aria-current={
+                  path === href
+                    ? 'page'
+                    : path.startsWith(href + '/') || paths[href.slice(1)]?.includes(path)
+                      ? 'location'
+                      : undefined
+                }
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        </div>
+      </header>
+      <main id="content">
+        <Page path={path} />
       </main>
-      <Footer />
+      <footer className="end">
+        <div className="frame">
+          <div>
+            <strong>Ashok M</strong> · Bengaluru, India
+          </div>
+          <nav aria-label="Footer">
+            <a href="/contact">Contact</a>
+            <a href={me.linkedin}>LinkedIn</a>
+            <a href={me.github}>GitHub</a>
+            <a href="/feed.xml">RSS</a>
+            <a href="/cv/Ashok-M-CV.pdf">CV (PDF)</a>
+          </nav>
+        </div>
+      </footer>
     </>
   )
 }

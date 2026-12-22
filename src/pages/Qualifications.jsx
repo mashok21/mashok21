@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import SectionHeader from '../components/SectionHeader'
 import Section from '../components/Section'
 import EntryList from '../components/EntryList'
@@ -6,18 +5,12 @@ import EntryGroupTree from '../components/EntryGroupTree'
 import ExternalLink from '../components/ExternalLink'
 import { qualifications } from '../data/qualifications'
 import { educationTree } from '../data/education'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
 
 export default function Qualifications() {
-  usePageMetaForRoute('/qualifications')
-
   return (
     <div className="page">
       <div className="container">
-        <SectionHeader
-          eyebrow="Background"
-          title="Qualifications, education and honors"
-        />
+        <SectionHeader eyebrow="Background" title="Qualifications, education and honors" />
 
         <Section title="Professional Qualifications">
           <div className="credentials-list">
@@ -28,7 +21,11 @@ export default function Qualifications() {
                     <span className="entry__logo-wrap">
                       {q.url ? (
                         <ExternalLink href={q.url}>
-                          <img className="entry__logo" src={q.logo} alt={`${q.meta} logo, verify credential`} />
+                          <img
+                            className="entry__logo"
+                            src={q.logo}
+                            alt={`${q.meta} logo, verify credential`}
+                          />
                         </ExternalLink>
                       ) : (
                         <img className="entry__logo" src={q.logo} alt={`${q.meta} logo`} />
@@ -37,7 +34,7 @@ export default function Qualifications() {
                   ) : null}
                   <div className="entry__body">
                     <div className="entry__title">
-                      {q.path ? <Link to={q.path}>{q.title}</Link> : q.title}
+                      {q.path ? <a href={q.path}>{q.title}</a> : q.title}
                     </div>
                     <div className="entry__meta">
                       {q.url ? <ExternalLink href={q.url}>{q.meta}</ExternalLink> : q.meta}

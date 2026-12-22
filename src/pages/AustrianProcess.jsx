@@ -1,11 +1,8 @@
 import SectionHeader from '../components/SectionHeader'
 import Section from '../components/Section'
 import ExternalLink from '../components/ExternalLink'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
 
 export default function AustrianProcess() {
-  usePageMetaForRoute('/austrianprocess')
-
   return (
     <div className="page">
       <div className="container">
@@ -21,11 +18,11 @@ export default function AustrianProcess() {
 
         <Section title="The Hayekian-Garrison Triangle">
           <p>
-            The triangle shows how time preference shapes the structure of capital. A single
-            slider sets the balance between saving and consumption. Move it toward saving and the
-            production structure lengthens. Move it toward consumption and it shortens. Two
-            triangles, an initial phase and a later phase, make the compounding effect of that
-            choice visible directly, rather than as an abstract claim.
+            The triangle shows how time preference shapes the structure of capital. A single slider sets
+            the balance between saving and consumption. Move it toward saving and the production
+            structure lengthens. Move it toward consumption and it shortens. Two triangles, an initial
+            phase and a later phase, make the compounding effect of that choice visible directly, rather
+            than as an abstract claim.
           </p>
           <img
             src="/images/garrison-triangle.png"
@@ -41,18 +38,18 @@ export default function AustrianProcess() {
           <p>
             Ask Austrian is a research assistant grounded in 28 primary Austrian economics texts,
             including Mises, Rothbard, Menger, Böhm-Bawerk and Hayek. It answers from the texts
-            directly, not from a general model's prior knowledge, and two independent guardrails
-            stop it from giving financial or investment advice.
+            directly, not from a general model's prior knowledge, and two independent guardrails stop it
+            from giving financial or investment advice.
           </p>
         </Section>
 
         <Section title="Also on the platform">
           <p>
-            Live interest-rate telemetry pulled from FRED data with historical crisis annotations,
-            a central-planning simulator built around the economic calculation problem, a scored
-            quiz on Austrian concepts, and a curated reading shelf. The site was built with an
-            autonomous build loop: an AI assessment pass, an implementation pass, and an automated
-            test pass, repeated until a change is verified.
+            Live interest-rate telemetry pulled from FRED data with historical crisis annotations, a
+            central-planning simulator built around the economic calculation problem, a scored quiz on
+            Austrian concepts, and a curated reading shelf. The site was built with an autonomous build
+            loop: an AI assessment pass, an implementation pass, and an automated test pass, repeated
+            until a change is verified.
           </p>
         </Section>
 

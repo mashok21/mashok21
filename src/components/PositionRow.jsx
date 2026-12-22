@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom'
-
 // The one row layout for "a position held at an institution over a period,
 // with a description": title (optionally linked), an optional topic
 // sub-line (what was actually taught/done, when that's more than the
@@ -19,7 +17,7 @@ export default function PositionRow({
 }) {
   return (
     <>
-      <span className="entry__title">{path ? <Link to={path}>{title}</Link> : title}</span>
+      <span className="entry__title">{path ? <a href={path}>{title}</a> : title}</span>
       {topic ? <div className="entry__topic">{topic}</div> : null}
       <span className="entry__meta">{period}</span>
       <div className="entry__note">

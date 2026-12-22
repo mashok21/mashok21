@@ -1,11 +1,8 @@
 import SectionHeader from '../components/SectionHeader'
 import EntryGroupTree from '../components/EntryGroupTree'
 import { certificationGroups } from '../data/certifications'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
 
 export default function ContinuousLearning() {
-  usePageMetaForRoute('/continuous-learning')
-
   return (
     <div className="page">
       <div className="container">

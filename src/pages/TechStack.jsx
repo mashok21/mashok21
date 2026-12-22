@@ -1,11 +1,10 @@
 import SectionHeader from '../components/SectionHeader'
 import ExternalLink from '../components/ExternalLink'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
 
 const orchestration = {
   key: 'orchestration',
   label: 'ai & agent orchestration',
-  color: 'var(--gold-soft)',
+  color: 'var(--gold-text)',
   tags: ['LangGraph', 'RAG', 'Gemini', 'Claude'],
 }
 
@@ -33,21 +32,6 @@ const layers = [
 
 const projects = [
   {
-    name: 'stonelink-monte-carlo-simulation',
-    tags: ['Django', 'DRF', 'React', 'NumPy'],
-    desc: 'A Monte Carlo portfolio risk engine built for Stonelink Investment Labs and deployed on Railway and Vercel. It runs 3,000-path simulations, vectorized with NumPy, and repairs the covariance matrix to keep it positive semi-definite. The codebase is client-confidential.',
-    links: (
-      <>
-        <ExternalLink href="https://github.com/mashok21/stonelink-monte-carlo-simulation">
-          backend (private)
-        </ExternalLink>
-        <ExternalLink href="https://github.com/mashok21/stonelink-monte-carlo-simulation-frontend">
-          frontend (private)
-        </ExternalLink>
-      </>
-    ),
-  },
-  {
     name: 'mutualfundsanalysis',
     tags: ['Python', 'PCA', 'k-means'],
     desc: 'An analysis of mutual fund schemes that starts with descriptive stats, moves through structural PCA and k-means clustering, and ends with governed next-month forecasting on scheme-level panel data.',
@@ -66,8 +50,6 @@ const projects = [
 ]
 
 export default function TechStack() {
-  usePageMetaForRoute('/tech-stack')
-
   return (
     <div className="page tech-page">
       <div className="container">

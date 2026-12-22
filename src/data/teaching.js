@@ -6,7 +6,7 @@
 // title, so a multi-course role doesn't produce a wrapping run-on heading.
 
 export const pedagogyNote =
-  'Teaching is practitioner-anchored across every role. The emphasis is on economic reasoning and quantitative judgment in real business contexts, not mechanical application of methods or tools.'
+  'I teach economics and statistics through decisions students can examine, from choosing a sample to deciding when to invest in a factory.'
 
 export const teachingRoles = [
   {
@@ -93,7 +93,8 @@ export const teachingRoles = [
 export const talks = [
   {
     title: 'Board of Studies Member (Invited Industry Expert)',
-    venue: 'JAIN Online, JAIN (Deemed-to-be University), Centre for Distance and Online Education, Bengaluru',
+    venue:
+      'JAIN Online, JAIN (Deemed-to-be University), Centre for Distance and Online Education, Bengaluru',
     date: '24 Jun 2025',
     description:
       'Invited as a Chartered Accountant with an investment industry background to contribute to curriculum design and syllabus review for Academic Year 2025-2026, ahead of joining as Adjunct Faculty.',

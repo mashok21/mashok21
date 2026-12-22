@@ -2,7 +2,6 @@ import SectionHeader from '../components/SectionHeader'
 import EntryList from '../components/EntryList'
 import PositionRow from '../components/PositionRow'
 import { experienceGroups } from '../data/experience'
-import { usePageMetaForRoute } from '../hooks/usePageMeta'
 
 function RoleGroup({ group }) {
   return (
@@ -27,15 +26,13 @@ function RoleGroup({ group }) {
 }
 
 export default function Experience() {
-  usePageMetaForRoute('/experience')
-
   return (
     <div className="page">
       <div className="container">
         <SectionHeader
           eyebrow="Background"
           title="Work history and industry experience"
-          intro="Twenty years in financial markets, including equity research, wealth management, investment banking and corporate-finance leadership. It began with an early foundation in audit, before returning to independent research and practice."
+          intro="My work spans two decades in equity research, wealth management, investment banking and corporate finance. I now consult on macroeconomics and run two independent practices."
         />
         {experienceGroups.map((group) => (
           <RoleGroup group={group} key={group.theme} />
