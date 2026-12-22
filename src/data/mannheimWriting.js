@@ -6,11 +6,6 @@
 
 export const mannheimArticles = [
   {
-    title: 'Different mutual funds. The same underlying companies?',
-    date: 'Dec 2026',
-    url: 'https://mannheimcapital.com/writing/different-mutual-funds-same-underlying-companies',
-  },
-  {
     title: "SEBI's Switch Relief Turns on a Detail Nobody Has Settled",
     date: 'Dec 2026',
     url: 'https://mannheimcapital.com/writing/sebis-switch-relief-turns-on-a-detail-nobody-has-settled',
@@ -54,5 +49,10 @@ export const mannheimArticles = [
     title: 'An SGB Bought on the Exchange No Longer Gets the Tax Exemption',
     date: 'Sep 2026',
     url: 'https://mannheimcapital.com/writing/an-sgb-bought-on-the-exchange-no-longer-gets-the-tax-exemption',
+  },
+  {
+    title: 'CAS Fixed One Closing-Price Problem and Created Another',
+    date: 'Sep 2026',
+    url: 'https://mannheimcapital.com/writing/cas-fixed-one-closing-price-problem-and-created-another',
   },
 ]
