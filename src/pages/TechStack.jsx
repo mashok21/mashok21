@@ -32,9 +32,15 @@ const layers = [
 
 const projects = [
   {
+    name: 'economics-lab',
+    tags: ['JavaScript', 'Python', 'Monte Carlo'],
+    desc: 'Five interactive models and three experiments. Explore the cost of a delay, simulate portfolio outcomes or measure changes in paired quiz scores.',
+    links: <ExternalLink href="https://github.com/mashok21/economics-lab">github.com/mashok21/economics-lab</ExternalLink>,
+  },
+  {
     name: 'mutualfundsanalysis',
     tags: ['Python', 'PCA', 'k-means'],
-    desc: 'An analysis of mutual fund schemes that starts with descriptive stats, moves through structural PCA and k-means clustering, and ends with governed next-month forecasting on scheme-level panel data.',
+    desc: 'Which funds look alike? Explore portfolio characteristics using PCA and clustering with 90 fictional funds. In the original study, no fitted model beat a zero-return forecast on the final holdout.',
     links: (
       <ExternalLink href="https://github.com/mashok21/mutualfundsanalysis">
         github.com/mashok21/mutualfundsanalysis

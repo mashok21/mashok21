@@ -12,13 +12,13 @@ I teach economics and statistics and consult for [Stonelink Investment Labs](htt
 
 ### [Mutual fund analysis](https://github.com/mashok21/mutualfundsanalysis) · Python
 
-Which funds look alike, and how much can their characteristics tell us about next month? This project uses principal component analysis and clustering to compare schemes. It separates regression analysis of same-month relationships from forecasting. The code is public. The underlying data is proprietary.
+Which funds look alike, and how much can their characteristics tell us about next month? This project uses principal component analysis and clustering to compare schemes. It separates regression analysis of same-month relationships from forecasting. No fitted model beat a zero-return forecast on the final holdout. [Try the clustering example with 90 fictional funds](https://github.com/mashok21/mutualfundsanalysis/tree/main/examples). The original dataset is proprietary.
 
 ### [Economics lab](https://mashok21.com/lab) · Interactive models
 
 A machine generates 10 units of receipts each month it operates. What does a three-month delay cost in the first year? Change the start date in *The cost of a delay* and compare cumulative receipts with the original plan.
 
-[Explore the model equations](src/data/models.js) · [Read about the timing of capital](https://mashok21.com/writing/timing-of-capital)
+[Run the five models and three Python experiments](https://github.com/mashok21/economics-lab) · [Read about the timing of capital](https://mashok21.com/writing/timing-of-capital)
 
 <details>
 <summary><strong>About this repository and local setup</strong></summary>
