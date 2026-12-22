@@ -1,3 +1,4 @@
+import { Profiles } from '../components/Connect'
 import { Sheet, Rows } from './Directory'
 import { mannheimArticles } from '../data/mannheimWriting'
 import { identity } from '../data/profile'
@@ -23,6 +24,8 @@ export default function MannheimCapital() {
         <a href="https://www.mannheimcapital.com/">Practice website ↗</a>
         <a href="https://www.mannheimcapital.com/contact">Distribution enquiries ↗</a>
       </div>
+      <h2>Follow Mannheim Capital</h2>
+      <div className="actions"><Profiles business /></div>
       <h2>From the practice</h2>
       <Rows items={mannheimArticles.map((x) => [x.url, x.title, x.date + ' · Mannheim Capital'])} />
     </Sheet>
