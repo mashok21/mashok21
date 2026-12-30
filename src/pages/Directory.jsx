@@ -44,7 +44,7 @@ export function About() {
           [
             '/experience',
             'Career',
-            'From Deloitte and Irevna to corporate finance and independent research.',
+            'From Deloitte and Irevna (part of Crisil, a company of S&P Global) to corporate finance and independent research.',
           ],
           [
             '/qualifications',

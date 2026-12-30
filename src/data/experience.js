@@ -42,7 +42,7 @@ export const experienceGroups = [
       },
       {
         title: 'Senior Research Analyst',
-        employer: 'Irevna (subsequently integrated into CRISIL as CRISIL Intelligence)',
+        employer: 'Irevna (part of Crisil, a company of S&P Global)',
         period: 'Jun 2006 – Dec 2010',
         location: 'Chennai',
         status: 'past',
