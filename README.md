@@ -32,7 +32,7 @@ This repo is the source of the personal website above.
   generates the HTML, CVs, research citations, per-page share images, RSS and sitemap.
 - **Automation:** GitHub Actions run a build check (`ci.yml`) and a daily sync of writing from
   Mannheim Capital (`sync-mannheim-writing.yml`).
-- **Content:** page content lives in `src/data/`, sourced from `master_profile.md`.
+- **Content:** page content lives in `src/data/`.
 
 ### Run locally
 
