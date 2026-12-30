@@ -6,6 +6,16 @@
 
 export const mannheimArticles = [
   {
+    title: 'How sure everyone sounded',
+    date: 'Dec 2026',
+    url: 'https://mannheimcapital.com/writing/how-sure-everyone-sounded',
+  },
+  {
+    title: 'Two Decades of Growth, Two Very Different Returns',
+    date: 'Dec 2026',
+    url: 'https://mannheimcapital.com/writing/india-and-the-sensex-both-grew-rarely-in-step',
+  },
+  {
     title: 'Different mutual funds. The same underlying companies?',
     date: 'Dec 2026',
     url: 'https://mannheimcapital.com/writing/different-mutual-funds-same-underlying-companies',
@@ -44,15 +54,5 @@ export const mannheimArticles = [
     title: "India's Swap Window: The RBI Didn't Waive a Cost, It Took a Position",
     date: 'Sep 2026',
     url: 'https://mannheimcapital.com/writing/indias-swap-window-the-rbi-took-a-position',
-  },
-  {
-    title: 'Probate Stopped Being Mandatory in December 2025',
-    date: 'Sep 2026',
-    url: 'https://mannheimcapital.com/writing/probate-stopped-being-mandatory-in-december-2025',
-  },
-  {
-    title: 'An SGB Bought on the Exchange No Longer Gets the Tax Exemption',
-    date: 'Sep 2026',
-    url: 'https://mannheimcapital.com/writing/an-sgb-bought-on-the-exchange-no-longer-gets-the-tax-exemption',
   },
 ]
