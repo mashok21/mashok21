@@ -6,6 +6,11 @@
 
 export const mannheimArticles = [
   {
+    title: 'The Nifty Fell in 2026. A Monthly Investor Could Still Finish Ahead',
+    date: 'Jan 2027',
+    url: 'https://mannheimcapital.com/writing/the-nifty-fell-in-2026-a-monthly-investor-could-still-finish-ahead',
+  },
+  {
     title: 'How sure everyone sounded',
     date: 'Dec 2026',
     url: 'https://mannheimcapital.com/writing/how-sure-everyone-sounded',
@@ -49,10 +54,5 @@ export const mannheimArticles = [
     title: 'India Had the FIRE Writing Before It Had the Products',
     date: 'Sep 2026',
     url: 'https://mannheimcapital.com/writing/india-had-the-fire-writing-before-it-had-the-products',
-  },
-  {
-    title: "India's Swap Window: The RBI Didn't Waive a Cost, It Took a Position",
-    date: 'Sep 2026',
-    url: 'https://mannheimcapital.com/writing/indias-swap-window-the-rbi-took-a-position',
   },
 ]
