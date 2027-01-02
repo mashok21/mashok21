@@ -6,6 +6,11 @@
 
 export const mannheimArticles = [
   {
+    title: 'RBI Has Flagged AI Debt. Is Any of It Yours?',
+    date: 'Jan 2027',
+    url: 'https://mannheimcapital.com/writing/rbi-has-flagged-ai-debt-is-any-of-it-yours',
+  },
+  {
     title: 'The Nifty Fell in 2026. A Monthly Investor Could Still Finish Ahead',
     date: 'Jan 2027',
     url: 'https://mannheimcapital.com/writing/the-nifty-fell-in-2026-a-monthly-investor-could-still-finish-ahead',
@@ -49,10 +54,5 @@ export const mannheimArticles = [
     title: "Medical Inflation in India: The Number Everyone Quotes Isn't a Price Index",
     date: 'Sep 2026',
     url: 'https://mannheimcapital.com/writing/medical-inflation-is-not-a-price-index',
-  },
-  {
-    title: 'India Had the FIRE Writing Before It Had the Products',
-    date: 'Sep 2026',
-    url: 'https://mannheimcapital.com/writing/india-had-the-fire-writing-before-it-had-the-products',
   },
 ]
